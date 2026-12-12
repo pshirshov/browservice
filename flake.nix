@@ -39,19 +39,19 @@
 
         runtimeLibs = with pkgs; [
           # X11 and graphics
-          xorg.libX11
-          xorg.libXcomposite
-          xorg.libXcursor
-          xorg.libXdamage
-          xorg.libXext
-          xorg.libXfixes
-          xorg.libXi
-          xorg.libXrandr
-          xorg.libXrender
-          xorg.libXScrnSaver
-          xorg.libXtst
-          xorg.libxcb
-          xorg.libxshmfence
+          libx11
+          libxcomposite
+          libxcursor
+          libxdamage
+          libxext
+          libxfixes
+          libxi
+          libxrandr
+          libxrender
+          libxscrnsaver
+          libxtst
+          libxcb
+          libxshmfence
           libxkbcommon
 
           # GTK and related
@@ -144,8 +144,8 @@
 
           buildInputs = with pkgs; [
             pango
-            xorg.libX11
-            xorg.libxcb
+            libx11
+            libxcb
             poco
             libjpeg
             zlib
@@ -238,7 +238,7 @@
 
           packages = with pkgs; [
             xvfb-run
-            xorg.xauth
+            xauth
             gdb
           ];
 
